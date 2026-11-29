@@ -1,5 +1,8 @@
 import type { Dictionary } from "@/lib/i18n";
 
+const flutterWebUrl =
+  "https://1acc0238-2620-4950-gastify-cravewallet.github.io/CraveWallet-Flutter/";
+
 export default function DownloadCTA({ dict }: { dict: Dictionary["download"] }) {
   return (
     <section id="download" className="py-[var(--space-8)] md:py-[var(--space-10)] bg-inverse-surface relative overflow-hidden">
@@ -35,8 +38,7 @@ export default function DownloadCTA({ dict }: { dict: Dictionary["download"] }) 
           </p>
 
           <a
-            href="/CraveWallet-TB1-cloud-debug.apk"
-            download
+            href={flutterWebUrl}
             className="btn inline-flex items-center gap-[var(--space-2)] bg-primary text-on-primary font-semibold px-[var(--space-6)] py-[var(--space-4)] text-[15px] hover:bg-primary-dark"
             style={{ borderRadius: "var(--radius-md)" }}
           >

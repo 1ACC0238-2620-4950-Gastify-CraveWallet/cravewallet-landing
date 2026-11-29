@@ -16,11 +16,11 @@
       { "label": "Home", "href": "#hero" },
       { "label": "The problem", "href": "#problem" },
       { "label": "Solution", "href": "#solution" },
-      { "label": "Download", "href": "#download" },
+      { "label": "Try the app", "href": "#download" },
       { "label": "Premium", "href": "#premium" },
       { "label": "FAQ", "href": "#faq" }
     ],
-    "cta": "Download free",
+    "cta": "Try it free",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "toggleTheme": "Switch between light and dark mode",
@@ -35,13 +35,13 @@
     "title": ["Automatic", "charges"],
     "titleHighlight": "don't warn you.",
     "titleTail": "CraveWallet does.",
-    "body": "Bring Spotify, Netflix, Smart Fit and all your recurring expenses together. Get alerts 24 hours before every charge. Convert USD to soles with the Banco de la Nación exchange rate.",
+    "body": "Bring Spotify, Netflix, Smart Fit and all your recurring expenses together. Get alerts 24 hours before every charge. See an estimate in soles with a dated exchange rate.",
     "phoneAlt": "CraveWallet home screen showing monthly spending and upcoming charges",
-    "ctaPrimary": "Download free",
+    "ctaPrimary": "Try it free",
     "ctaSecondary": "See the problem",
     "stats": [
       { "value": "4 – 8", "label": "active subscriptions per user" },
-      { "value": "S/ → $", "label": "real-time conversion" },
+      { "value": "USD → PEN", "label": "estimate in soles" },
       { "value": "−24h", "label": "alert before every charge" }
     ]
   },
@@ -105,18 +105,18 @@
         "description": "A notification before every automatic renewal. Enough time to decide whether to cancel before it hits your account."
       },
       {
-        "title": "Spot what you don't use",
-        "description": "Automatically flags subscriptions with no activity in the last 30 days. Cancel what doesn't add value, save what matters."
+        "title": "Mark subscriptions you no longer use",
+        "description": "Mark subscriptions you no longer use and decide which to keep. Cancel the service directly with its provider."
       },
       {
-        "title": "Real-time PEN/USD conversion",
-        "description": "Exactly how much you pay in soles, using the Banco de la Nación exchange rate. Updated by the minute."
+        "title": "USD to PEN estimate",
+        "description": "See the estimated amount in soles and the date of the exchange rate. The final charge depends on your bank’s rate."
       }
     ]
   },
   "tone": [
     "Spotify charges you tomorrow — S/ 17.90. Should we let it go through?",
-    "You cancelled Dropbox! That's USD 9.99 back in your pocket every month.",
+    "You marked Dropbox as cancelled. Potential savings this cycle: USD 9.99.",
     "You're offline. We'll check the exchange rate as soon as you're back online."
   ],
   "preview": {
@@ -174,11 +174,11 @@
       "items": [
         "Up to 5 tracked subscriptions",
         "Alerts 24h before every charge",
-        "Real-time PEN/USD conversion",
+        "USD to PEN estimate",
         "History for the last 30 days",
         "Predefined spending categories"
       ],
-      "cta": "Download free"
+      "cta": "Try it free"
     },
     "pro": {
       "badge": "Coming soon",
@@ -190,8 +190,7 @@
         "Unlimited subscriptions",
         "Spending analysis by category",
         "Custom monthly budget",
-        "Export data to Excel / PDF",
-        "Inactive subscription detection",
+        "USD billing history",
         "No ads",
         "Priority support"
       ],
@@ -199,13 +198,13 @@
     }
   },
   "download": {
-    "eyebrow": "Free download",
+    "eyebrow": "Try CraveWallet",
     "title": "Start today.",
     "titleMuted": "Your wallet",
     "titleTail": "will thank you.",
-    "body": "Basic plan free forever. No credit card, no commitment. Available for Android.",
-    "cta": "Get it on Android",
-    "requirement": "Test APK (15 MB). Requires Android 8.0 or later; Android will ask you to allow installs from this browser.",
+    "body": "Explore CraveWallet in your browser. The TB2 Android release is distributed through Firebase App Distribution.",
+    "cta": "Open CraveWallet Web",
+    "requirement": "To install the TB2 APK on Android, open the Firebase invitation from the team and follow the installation instructions.",
     "trust": [
       "No bank connection needed",
       "Free plan always available",
@@ -218,7 +217,7 @@
       { "label": "The problem", "href": "#problem" },
       { "label": "Solution", "href": "#solution" },
       { "label": "Preview", "href": "#preview" },
-      { "label": "Download", "href": "#download" },
+      { "label": "Try the app", "href": "#download" },
       { "label": "Premium", "href": "#premium" }
     ],
     "termsLabel": "Terms and Conditions",
@@ -350,13 +349,13 @@
       "cancel": "Cancel",
       "renew": "Renew",
       "items": [
-        { "title": "You cancelled Dropbox!", "body": "USD 9.99 back in your pocket." },
+        { "title": "Dropbox marked as cancelled", "body": "Potential savings this cycle: USD 9.99." },
         { "title": "Netflix renews in 3 days", "body": "S/ 43.90 — Sep 28" }
       ]
     },
     "exchange": {
       "title": "Exchange rate",
-      "source": "Banco de la Nación · 2 min ago",
+      "source": "Example exchange rate",
       "equals": "USD 1.00 equals",
       "delta": "+0.03 vs yesterday",
       "list": "Your subscriptions in PEN"
