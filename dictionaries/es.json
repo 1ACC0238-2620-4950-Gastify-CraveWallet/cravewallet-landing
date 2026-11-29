@@ -389,7 +389,7 @@
   },
   "newsletter": {
     "title": "Entérate cuando CraveWallet esté disponible.",
-    "body": "Déjanos tu correo y te avisaremos del lanzamiento y de futuras promociones. Nada más.",
+    "body": "Déjanos tu correo para recibir un aviso cuando se lance CraveWallet.",
     "label": "Correo electrónico",
     "placeholder": "tucorreo@ejemplo.com",
     "submit": "Avísame",
