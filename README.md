@@ -48,10 +48,4 @@ También puedes definir las variables de entorno `NEXT_PUBLIC_VIDEO_ABOUT_PRODUC
 
 La página de Términos y Condiciones está disponible en ambos idiomas (`/en/terms` y `/es/terms`) y enlazada desde el pie de página (`components/Footer.tsx`). Su contenido se encuentra en `dictionaries/en.json` y `dictionaries/es.json` bajo la clave `"terms"`.
 
-Antes de la entrega final, reemplaza los marcadores `[COMPLETAR: ...]` en ambos diccionarios (`dictionaries/es.json` y `dictionaries/en.json`):
-
-1. `[COMPLETAR: correo de contacto]` — correo oficial de soporte del equipo Gastify.
-2. `[COMPLETAR: enlace o correo para solicitud de eliminación de cuenta]` — canal para ejercer la baja de cuenta y borrado de datos.
-3. `[COMPLETAR: plazo de atención en días hábiles, p. ej. 5 días hábiles]` — plazo máximo de atención para solicitudes de eliminación de datos.
-4. `[COMPLETAR: razón social / RUC o identificación legal del responsable]` — datos legales del titular (o mantener como proyecto académico UPC).
-5. `[COMPLETAR: dirección o canal oficial de soporte]` — dirección o canal de atención al usuario.
+Los diccionarios identifican a Gastify como proyecto académico de la UPC y muestran el correo del equipo para soporte, privacidad y solicitudes de eliminación de cuenta.

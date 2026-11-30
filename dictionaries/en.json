@@ -305,7 +305,7 @@
         "title": "5. User Control, Data Portability, and Account Deletion",
         "paragraphs": [
           "You retain full ownership of all information you log in CraveWallet. At any time, you can view, edit, or delete individual subscriptions, delivery expenses, and budget limits directly within the application.",
-          "You also have the right to request the permanent and irreversible deletion of your account and all associated records stored in our database (account email, subscription history, delivery expense logs, and monthly budgets) by submitting a request via [COMPLETAR: enlace o correo para solicitud de eliminación de cuenta]. We will process permanent deletion within a maximum of [COMPLETAR: plazo de atención en días hábiles, p. ej. 5 días hábiles] and confirm completion by email."
+          "You also have the right to request the permanent and irreversible deletion of your account and all associated records stored in our database (account email, subscription history, delivery expense logs, and monthly budgets) by submitting a request via u202519273@upc.edu.pe. The team will reply by email with an update on the request."
         ],
         "bullets": []
       },
@@ -317,10 +317,10 @@
         ],
         "bullets": [
           "Project Owner / Startup: Gastify — Software Engineering Team, Universidad Peruana de Ciencias Aplicadas (UPC), Lima, Peru.",
-          "Legal Entity / Tax ID (if applicable): [COMPLETAR: razón social / RUC o identificación legal del responsable]",
-          "Support and Contact Email: [COMPLETAR: correo de contacto]",
-          "Privacy and Account Deletion Requests: [COMPLETAR: enlace o correo para solicitud de eliminación de cuenta]",
-          "Official Support Channel or Address: [COMPLETAR: dirección o canal oficial de soporte]"
+          "Academic project team: Gastify (UPC)",
+          "Support and Contact Email: u202519273@upc.edu.pe",
+          "Privacy and Account Deletion Requests: u202519273@upc.edu.pe",
+          "Official Support Channel or Address: u202519273@upc.edu.pe"
         ]
       }
     ]
