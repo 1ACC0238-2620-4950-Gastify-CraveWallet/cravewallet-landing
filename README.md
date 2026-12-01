@@ -28,7 +28,7 @@ npm run build
 
 ## Cómo configurar los videos (About the Product & About the Team)
 
-La sección de videos (`components/Videos.tsx`, ancla `#videos`) está lista para incrustar los videos **About the Product** y **About the Team** de YouTube exigidos por la rúbrica del curso. Mientras las URLs estén vacías (`""`), la sección no se renderiza en la página.
+La sección de videos (`components/Videos.tsx`, ancla `#videos`) incrusta los videos de YouTube exigidos por la rúbrica. **About the Team** ya está configurado con el video publicado por el equipo; **About the Product** aparecerá cuando se añada su enlace. La sección se muestra si al menos una URL está configurada.
 
 Para activarla, pega los enlaces de YouTube (acepta formatos `https://www.youtube.com/watch?v=...`, `https://youtu.be/...` o `https://www.youtube.com/embed/...`) en **`lib/videos.ts`**:
 
@@ -36,7 +36,7 @@ Para activarla, pega los enlaces de YouTube (acepta formatos `https://www.youtub
 // lib/videos.ts
 export const VIDEO_URLS = {
   aboutProduct: process.env.NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL ?? "https://www.youtube.com/watch?v=TU_ID_PRODUCTO",
-  aboutTeam: process.env.NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL ?? "https://www.youtube.com/watch?v=TU_ID_EQUIPO",
+  aboutTeam: process.env.NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL ?? "https://youtu.be/y7Px1tNJnK0",
 } as const;
 ```
 

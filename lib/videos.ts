@@ -1,10 +1,10 @@
 // URLs de los videos requeridos por la rúbrica del curso (About the Product y About the Team).
 // Pega aquí los enlaces de YouTube (formato watch?v=..., youtu.be/... o embed/...) cuando estén listos,
 // o defínelos en variables de entorno NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL y NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL.
-// Mientras ambos valores estén vacíos (""), la sección #videos permanece oculta en la landing page.
+// La sección #videos aparece cuando al menos uno de los enlaces está configurado.
 export const VIDEO_URLS = {
   aboutProduct: process.env.NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL ?? "",
-  aboutTeam: process.env.NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL ?? "",
+  aboutTeam: process.env.NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL ?? "https://youtu.be/y7Px1tNJnK0",
 } as const;
 
 export function toYouTubeEmbedUrl(rawUrl: string): string | null {
