@@ -3,7 +3,7 @@
 // o defínelos en variables de entorno NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL y NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL.
 // La sección #videos aparece cuando al menos uno de los enlaces está configurado.
 export const VIDEO_URLS = {
-  aboutProduct: process.env.NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL ?? "",
+  aboutProduct: process.env.NEXT_PUBLIC_VIDEO_ABOUT_PRODUCT_URL ?? "https://youtu.be/c0sVosLeIK0",
   aboutTeam: process.env.NEXT_PUBLIC_VIDEO_ABOUT_TEAM_URL ?? "https://youtu.be/y7Px1tNJnK0",
 } as const;
 
